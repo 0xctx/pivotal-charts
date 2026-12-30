@@ -19,25 +19,34 @@
   "last_status": "ok"
  },
  "note": {
+  "defer_since": null,
+  "defers": 0,
+  "every": "7d",
+  "kind": "script",
+  "last_end": "2026-12-30T04:30:56Z",
+  "last_start": "2026-12-30T04:30:37Z",
+  "last_status": "needs-setup",
   "missing": [
    "CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY"
-  ]
+  ],
+  "next_try": null,
+  "reason": "add the secret CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY",
+  "run": "52679363168",
+  "waiting": {}
  },
  "site": {
   "defer_since": null,
   "defers": 0,
   "every": null,
   "kind": "script",
-  "last_end": "2026-12-30T04:29:58Z",
-  "last_start": "2026-12-30T04:29:43Z",
+  "last_end": "2026-12-30T04:30:56Z",
+  "last_start": "2026-12-30T04:30:41Z",
   "last_status": "ok",
   "missing": [],
   "next_try": null,
   "reason": "",
-  "run": "52679283406",
-  "waiting": {
-   "goal": "2026-12-30T04:29:58Z"
-  }
+  "run": "52679363168",
+  "waiting": {}
  },
  "tracker": {
   "missing": [

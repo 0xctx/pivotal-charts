@@ -11,26 +11,24 @@
    "waiting": {}
   },
   "note": {
-   "every": null,
-   "kind": null,
-   "last_end": null,
-   "last_start": null,
-   "last_status": null,
+   "every": "7d",
+   "kind": "script",
+   "last_end": "2026-12-30T04:30:56Z",
+   "last_start": "2026-12-30T04:30:37Z",
+   "last_status": "needs-setup",
    "next_try": null,
-   "reason": null,
-   "waiting": null
+   "reason": "add the secret CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY",
+   "waiting": {}
   },
   "site": {
    "every": null,
    "kind": "script",
-   "last_end": "2026-12-30T04:29:58Z",
-   "last_start": "2026-12-30T04:29:43Z",
+   "last_end": "2026-12-30T04:30:56Z",
+   "last_start": "2026-12-30T04:30:41Z",
    "last_status": "ok",
    "next_try": null,
    "reason": "",
-   "waiting": {
-    "goal": "2026-12-30T04:29:58Z"
-   }
+   "waiting": {}
   },
   "tracker": {
    "every": null,
@@ -85,8 +83,50 @@
    "status": "ok",
    "verdict": null,
    "verify": null
+  },
+  {
+   "emitted": 0,
+   "end": "2026-12-30T04:30:46Z",
+   "gpu": null,
+   "issue": null,
+   "items_failed": 0,
+   "items_ok": 0,
+   "job": "site",
+   "leg": "site-1",
+   "merged": null,
+   "model": null,
+   "pr": null,
+   "reason": "",
+   "review": null,
+   "rounds": null,
+   "run": "52679363168",
+   "start": "2026-12-30T04:30:41Z",
+   "status": "ok",
+   "verdict": null,
+   "verify": null
+  },
+  {
+   "emitted": 0,
+   "end": "2026-12-30T04:30:37Z",
+   "gpu": null,
+   "issue": null,
+   "items_failed": 0,
+   "items_ok": 0,
+   "job": "note",
+   "leg": "note-1",
+   "merged": null,
+   "model": null,
+   "pr": null,
+   "reason": "add the secret CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY",
+   "review": null,
+   "rounds": null,
+   "run": "52679363168",
+   "start": "2026-12-30T04:30:37Z",
+   "status": "needs-setup",
+   "verdict": null,
+   "verify": null
   }
  ],
  "schema": 1,
- "updated": "2026-12-30T04:29:58Z"
+ "updated": "2026-12-30T04:30:56Z"
 }
