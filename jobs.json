@@ -4,13 +4,13 @@
   "defers": 0,
   "every": "1h",
   "kind": "script",
-  "last_end": "2026-12-30T07:58:32Z",
-  "last_start": "2026-12-30T07:58:13Z",
+  "last_end": "2026-12-30T16:13:27Z",
+  "last_start": "2026-12-30T16:13:07Z",
   "last_status": "ok",
   "missing": [],
   "next_try": null,
   "reason": "",
-  "run": "52707399138",
+  "run": "52788944236",
   "waiting": {}
  },
  "doctor": {
@@ -46,7 +46,9 @@
   "next_try": null,
   "reason": "",
   "run": "52707485249",
-  "waiting": {}
+  "waiting": {
+   "goal": "2026-12-30T16:13:27Z"
+  }
  },
  "tracker": {
   "missing": [
