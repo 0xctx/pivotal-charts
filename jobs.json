@@ -4,13 +4,13 @@
   "defers": 0,
   "every": "1h",
   "kind": "script",
-  "last_end": "2026-12-31T02:48:10Z",
-  "last_start": "2026-12-31T02:47:46Z",
+  "last_end": "2026-12-31T11:06:30Z",
+  "last_start": "2026-12-31T11:06:09Z",
   "last_status": "ok",
   "missing": [],
   "next_try": null,
   "reason": "",
-  "run": "52888920433",
+  "run": "52953297268",
   "waiting": {}
  },
  "doctor": {
@@ -23,15 +23,15 @@
   "defers": 0,
   "every": "7d",
   "kind": "script",
-  "last_end": "2026-12-30T04:30:56Z",
-  "last_start": "2026-12-30T04:30:37Z",
+  "last_end": "2026-12-31T11:06:30Z",
+  "last_start": "2026-12-31T11:06:12Z",
   "last_status": "needs-setup",
   "missing": [
    "CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY"
   ],
   "next_try": null,
   "reason": "add the secret CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY",
-  "run": "52679363168",
+  "run": "52953297268",
   "waiting": {}
  },
  "site": {
@@ -46,7 +46,9 @@
   "next_try": null,
   "reason": "",
   "run": "52889024062",
-  "waiting": {}
+  "waiting": {
+   "goal": "2026-12-31T11:06:30Z"
+  }
  },
  "tracker": {
   "missing": [
